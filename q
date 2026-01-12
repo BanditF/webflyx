@@ -1,0 +1,36 @@
+[33mcommit bb7673fc7c58c20e929e171812d03a5ab8d10cfd[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Merge: 237fae1 26aeab1
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Sun Jan 11 20:51:41 2026 -0800
+
+    F: Merge branch 'add_classics'
+
+[33mcommit 237fae1955937eb3007ce349153198c072a9480c[m
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Sun Jan 11 20:44:32 2026 -0800
+
+    E: add contents data
+
+[33mcommit 26aeab1af3b1bc900aff3d5bbe2bd3d10b196921[m
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Sat Jan 10 22:05:46 2026 -0800
+
+    D: add classics
+
+[33mcommit f14112e8a04287eef61750a66e80d4003dd83a16[m
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Sun Jan 4 00:07:45 2026 -0800
+
+    C: add quotes
+
+[33mcommit b593ebe646c927ade69776bb95ee1890e0a72631[m
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Fri Jan 2 16:44:51 2026 -0800
+
+    B: add titles
+
+[33mcommit b0eb3431f0fa05f6190574a87d27176f88c4b78d[m
+Author: BanditF <fuchs.brandonp@gmail.com>
+Date:   Fri Jan 2 16:06:17 2026 -0800
+
+    A: add contents.md
